@@ -6,6 +6,8 @@ Plan9 Edit Guard watches who has each page open in the backoffice. When a page c
 
 Works with Umbraco 17.
 
+![An AI assistant saved the page while it was open, so the editor sees a red banner telling them to reload](https://raw.githubusercontent.com/danimalx/Plan9.Umbraco.EditGuard/main/docs/screenshots/stale-copy-banner.png)
+
 ## The problem
 
 Umbraco lets two people open the same page. Whoever saves last wins, and the other person's changes disappear without warning. The only way to get them back is the page history.
@@ -46,6 +48,12 @@ The same rules apply between two people. If a colleague saves a page you have op
 
 - **Amber banner:** another user also has this page open.
 - **Red banner:** someone saved this page after you opened it. It shows who and when, with a **Reload page** button. Until you reload, saving is blocked.
+
+![Red banner: the page was saved by someone else after you opened it](https://raw.githubusercontent.com/danimalx/Plan9.Umbraco.EditGuard/main/docs/screenshots/stale-copy-banner-closeup.png)
+
+If you click Save or Publish anyway, the save is cancelled and you get an "Edit conflict" message instead of overwriting their work:
+
+![Edit conflict message shown when saving an out-of-date copy](https://raw.githubusercontent.com/danimalx/Plan9.Umbraco.EditGuard/main/docs/screenshots/save-blocked.png)
 
 ## Installation
 

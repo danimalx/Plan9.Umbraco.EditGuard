@@ -3,13 +3,36 @@
   "Title": "Plan9 Edit Guard",
   "Description": "Stops editors, and AI assistants working through the Management API or MCP, from silently saving over each other's changes. A live banner shows who else has a page open and when it changed; saves from an out-of-date copy are blocked on the server. No locking to remember.",
   "Category": "Editor Tools",
-  "LicenseTypes": ["Free"],
+  "LicenseTypes": [
+    "Free"
+  ],
   "PackageType": "Package",
-  "Tags": ["concurrency", "edit conflict", "collaboration", "ai", "mcp", "backoffice"],
+  "Tags": [
+    "concurrency",
+    "edit conflict",
+    "collaboration",
+    "ai",
+    "mcp",
+    "backoffice"
+  ],
   "AuthorDetails": {
     "Name": "Plan 9",
     "Url": "https://www.plan9.co.uk"
   },
   "DocumentationUrl": "https://github.com/danimalx/Plan9.Umbraco.EditGuard#readme",
-  "IssueTrackerUrl": "https://github.com/danimalx/Plan9.Umbraco.EditGuard/issues"
+  "IssueTrackerUrl": "https://github.com/danimalx/Plan9.Umbraco.EditGuard/issues",
+  "Screenshots": [
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/danimalx/Plan9.Umbraco.EditGuard/main/docs/screenshots/stale-copy-banner.png",
+      "Caption": "An AI assistant saved the page over MCP while an editor had it open. The editor is told straight away."
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/danimalx/Plan9.Umbraco.EditGuard/main/docs/screenshots/stale-copy-banner-closeup.png",
+      "Caption": "The red banner says who saved and when, with a Reload page button."
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/danimalx/Plan9.Umbraco.EditGuard/main/docs/screenshots/save-blocked.png",
+      "Caption": "Saving the out-of-date copy is blocked on the server, so nobody's changes are lost."
+    }
+  ]
 }
