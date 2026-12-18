@@ -27,6 +27,10 @@
       "Caption": "An AI assistant saved the page over MCP while an editor had it open. The editor is told straight away."
     },
     {
+      "ImageUrl": "https://raw.githubusercontent.com/danimalx/Plan9.Umbraco.EditGuard/main/docs/screenshots/also-open-banner.png",
+      "Caption": "An amber banner shows when another user has the same page open."
+    },
+    {
       "ImageUrl": "https://raw.githubusercontent.com/danimalx/Plan9.Umbraco.EditGuard/main/docs/screenshots/stale-copy-banner-closeup.png",
       "Caption": "The red banner says who saved and when, with a Reload page button."
     },

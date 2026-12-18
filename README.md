@@ -47,6 +47,9 @@ The same rules apply between two people. If a colleague saves a page you have op
 ## What you see
 
 - **Amber banner:** another user also has this page open.
+
+![Amber banner: another user also has this page open](https://raw.githubusercontent.com/danimalx/Plan9.Umbraco.EditGuard/main/docs/screenshots/also-open-banner.png)
+
 - **Red banner:** someone saved this page after you opened it. It shows who and when, with a **Reload page** button. Until you reload, saving is blocked.
 
 ![Red banner: the page was saved by someone else after you opened it](https://raw.githubusercontent.com/danimalx/Plan9.Umbraco.EditGuard/main/docs/screenshots/stale-copy-banner-closeup.png)
