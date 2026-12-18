@@ -1,0 +1,15 @@
+{
+  "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json",
+  "Title": "Plan9 Edit Guard",
+  "Description": "Stops editors, and AI assistants working through the Management API or MCP, from silently saving over each other's changes. A live banner shows who else has a page open and when it changed; saves from an out-of-date copy are blocked on the server. No locking to remember.",
+  "Category": "Editor Tools",
+  "LicenseTypes": ["Free"],
+  "PackageType": "Package",
+  "Tags": ["concurrency", "edit conflict", "collaboration", "ai", "mcp", "backoffice"],
+  "AuthorDetails": {
+    "Name": "Plan 9",
+    "Url": "https://www.plan9.co.uk"
+  },
+  "DocumentationUrl": "https://github.com/danimalx/Plan9.Umbraco.EditGuard#readme",
+  "IssueTrackerUrl": "https://github.com/danimalx/Plan9.Umbraco.EditGuard/issues"
+}

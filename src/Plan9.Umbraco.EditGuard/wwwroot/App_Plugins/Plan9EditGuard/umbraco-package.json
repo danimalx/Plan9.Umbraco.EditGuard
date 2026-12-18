@@ -1,0 +1,21 @@
+{
+  "$schema": "../../umbraco-package-schema.json",
+  "id": "Plan9.Umbraco.EditGuard",
+  "name": "Plan9 Edit Guard",
+  "version": "1.0.0",
+  "allowPackageTelemetry": true,
+  "extensions": [
+    {
+      "type": "workspaceContext",
+      "alias": "Plan9.EditGuard.DocumentWorkspaceContext",
+      "name": "Plan9 Edit Guard (documents)",
+      "api": "/App_Plugins/Plan9EditGuard/edit-guard.js",
+      "conditions": [
+        {
+          "alias": "Umb.Condition.WorkspaceAlias",
+          "match": "Umb.Workspace.Document"
+        }
+      ]
+    }
+  ]
+}

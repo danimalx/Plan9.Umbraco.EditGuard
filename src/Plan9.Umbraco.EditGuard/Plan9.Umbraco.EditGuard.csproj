@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AddRazorSupportForMvc>true</AddRazorSupportForMvc>
+    <!-- Serve wwwroot at the site root, so the backoffice finds /App_Plugins/Plan9EditGuard -->
+    <StaticWebAssetBasePath>/</StaticWebAssetBasePath>
+    <RootNamespace>Plan9.Umbraco.EditGuard</RootNamespace>
+
+    <!-- NuGet -->
+    <PackageId>Plan9.Umbraco.EditGuard</PackageId>
+    <Version>1.0.0</Version>
+    <Title>Plan9 Edit Guard</Title>
+    <Authors>Plan 9</Authors>
+    <Company>Plan 9</Company>
+    <Description>Stops Umbraco editors, and AI assistants working through the Management API or MCP, from silently saving over each other's changes. Live banner shows who else has a page open and when it has been saved since you opened it; saves from an out-of-date copy are blocked on the server. No locking to remember.</Description>
+    <PackageTags>umbraco;umbraco-marketplace;umbraco-cms;backoffice;concurrency;edit-conflict;mcp;ai</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageProjectUrl>https://github.com/danimalx/Plan9.Umbraco.EditGuard</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/danimalx/Plan9.Umbraco.EditGuard</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Umbraco.Cms.Web.Common" Version="[17.0.0, 18.0.0)" />
+    <PackageReference Include="Umbraco.Cms.Api.Management" Version="[17.0.0, 18.0.0)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+    <None Include="assets\icon.png" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>
